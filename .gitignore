@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+bin/*.exe
+bin/*.dll
+*.gguf
+.pytest_cache/
+.ruff_cache/
+dist/
+docs
+.cursor

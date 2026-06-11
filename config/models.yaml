@@ -1,0 +1,23 @@
+defaults:
+  idle_ttl_seconds: 300
+  n_ctx: 16384
+
+models:
+  - name: qwen-4b
+    type: generation
+    path: D:/models/qwen2.5-4b-instruct-q4_k_m.gguf
+    n_ctx: 16384
+    n_gpu_layers: 99
+    n_parallel: 3
+    flash_attn: true
+    cache_type_k: q8_0
+    cache_type_v: q8_0
+    sampling:
+      temperature: 0.7
+      top_p: 0.9
+
+  - name: embed
+    type: embedding
+    path: D:/models/nomic-embed-text-v1.5.Q8_0.gguf
+    n_ctx: 2048
+    n_threads: 4
