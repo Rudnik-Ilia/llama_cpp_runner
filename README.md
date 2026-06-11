@@ -5,8 +5,6 @@ A local, **OpenAI-compatible** API gateway for running **GGUF** language models 
 `openai` SDK, LangChain, your own agent) at this server and run everything privately on
 your own machine.
 
-> Подробная документация на русском языке — в папке [`docs/`](docs/README.md).
-
 ---
 
 ## Table of contents
