@@ -10,3 +10,4 @@ bin/*.dll
 dist/
 docs
 .cursor
+.gitignore
